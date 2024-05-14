@@ -1,20 +1,9 @@
-<details>
-## <summary>접기/펼치기 버튼</summary>
-
-
-|제목|내용|
-|--|--|
-|1|1|
-|2|10|
-
-
-</details>
-
-
 ## express-market project
 목표: 상품과 관련한 CRUD가 구현된 내배캠 장터 백엔드 서버 만들기
 
 ## 필수 구현 : API
+<details>
+<summary>확인</summary>
 
 상품 생성 API
 
@@ -46,7 +35,7 @@
 - **상품 ID**를 **Path Parameter(`req.params`)**로 전달 받습니다.
 - **비밀번호**를 **Request body(`req.body`)**로 전달 받습니다.
 - **삭제할 상품과 비밀번호 일치 여부를 확인**한 후, 동일할 때만 글이 **삭제**되어야 합니다. 일치하지 않을 경우, **“비밀번호가 일치하지 않습니다.”** 메세지를 반환합니다.
-
+</details>
 
 ## 기술 스택
 1. 웹 프레임워크: Express.js
