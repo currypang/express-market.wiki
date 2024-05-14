@@ -1,4 +1,4 @@
-<details>
+
 <summary>접기/펼치기 버튼</summary>
 <div markdown="1">
 
@@ -8,7 +8,7 @@
 |2|10|
 
 </div>
-</details>
+
 
 ## express-market project
 목표: 상품과 관련한 CRUD가 구현된 내배캠 장터 백엔드 서버 만들기
