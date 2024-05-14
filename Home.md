@@ -59,10 +59,13 @@
 3. 얼마든지 추가적인 기능 추가 가능. 하지만 필수 구현부터!
 
 ## 기술 스택
+## 선택 구현 : 유효성 검사 및 에러처리
+<details>
+<summary>Click</summary>  
 1. 웹 프레임워크: Express.js
 2. 패키지 매니저: yarn
 3. 모듈 시스템: ESM
 4. 데이터베이스: MongoDb Atlas
 5. ODM: mongoose
-
+</details>
 
