@@ -1,5 +1,5 @@
-
-<summary>접기/펼치기 버튼</summary>
+<details>
+<summary>## 접기/펼치기 버튼</summary>
 <div markdown="1">
 
 |제목|내용|
@@ -8,12 +8,13 @@
 |2|10|
 
 </div>
+</details>
 
 
 ## express-market project
 목표: 상품과 관련한 CRUD가 구현된 내배캠 장터 백엔드 서버 만들기
 
-필수: API 구현
+## 필수 구현 : API
 
 상품 생성 API
 
