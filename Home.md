@@ -61,10 +61,10 @@
 
 <details>
 <summary>Click</summary>  
-1. 웹 프레임워크: Express.js
-2. 패키지 매니저: yarn
-3. 모듈 시스템: ESM
-4. 데이터베이스: MongoDb Atlas
-5. ODM: mongoose
+1. 웹 프레임워크: Express.js  
+2. 패키지 매니저: yarn  
+3. 모듈 시스템: ESM  
+4. 데이터베이스: MongoDb Atlas  
+5. ODM: mongoose  
 </details>
 
