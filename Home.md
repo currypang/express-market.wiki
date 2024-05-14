@@ -1,5 +1,5 @@
 <details>
-<summary>접기/펼치기 버튼</summary>
+## <summary>접기/펼치기 버튼</summary>
 
 
 |제목|내용|
