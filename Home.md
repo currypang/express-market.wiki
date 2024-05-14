@@ -3,7 +3,7 @@
 
 ## 필수 구현 : API
 <details>
-<summary>확인</summary>
+<summary>   Click</summary>
 
 상품 생성 API
 
