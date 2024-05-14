@@ -5,7 +5,7 @@
 <details>
 <summary>Click</summary>
 
-### 상품 생성 API
+#### 상품 생성 API
 
 - **상품명, 상품 설명, 담당자, 비밀번호**를 **Request body(`req.body`)**로 전달 받습니다.
 **상품 ID**는 전달 받지 않고, 자동으로 생성합니다. (MongoDB Document 추가 시 기본 생성되는 `**_id**`를 사용해도 됩니다.)
