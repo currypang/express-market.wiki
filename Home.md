@@ -1,9 +1,11 @@
 ## express-market project
 목표: 상품과 관련한 CRUD가 구현된 내배캠 장터 백엔드 서버 만들기
 
-## 필수 구현 : API
+## 필수 구현
 <details>
 <summary>Click</summary>  
+
+### API
 
 1. 상품 생성 API
 
