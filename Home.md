@@ -42,7 +42,7 @@
 ### **테스트:** 
 - [x] API Client로 동작 확인
 
-1. [**[Insomnia Client](https://insomnia.rest/)**](https://insomnia.rest/)를 이용하여 구현 한 모든 API가 정상 동작하는지 확인합니다.
+**Insomnia Client를 이용하여 구현 한 모든 API가 정상 동작하는지 확인합니다.
 </details>
 
 ## 선택 구현 : 유효성 검사 및 에러처리
