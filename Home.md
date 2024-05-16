@@ -38,6 +38,11 @@
 - [x] **상품 ID**를 **Path Parameter(`req.params`)**로 전달 받습니다.
 - [x] **비밀번호**를 **Request body(`req.body`)**로 전달 받습니다.
 - [x] **삭제할 상품과 비밀번호 일치 여부를 확인**한 후, 동일할 때만 글이 **삭제**되어야 합니다. 일치하지 않을 경우, **“비밀번호가 일치하지 않습니다.”** 메세지를 반환합니다.
+
+### **테스트:** 
+- [x] API Client로 동작 확인
+
+1. [**[Insomnia Client](https://insomnia.rest/)**](https://insomnia.rest/)를 이용하여 구현 한 모든 API가 정상 동작하는지 확인합니다.
 </details>
 
 ## 선택 구현 : 유효성 검사 및 에러처리
